@@ -1,4 +1,14 @@
-# Snapshot of the Pop-11 Grammar, 16th Oct 2022
+## Goal
+
+To document the grammar of Pop-11 in a formal notation that can be rendered into railroad diagrams for easy display on the web and incorporating into manuals.
+
+## Status of Work
+
+We started with the grammar described in "Pop11: A Practical Language for AI" and have gradually added in bits and pieces from the current Poplog implementation. This is a bigger and more complex language than described in the book - and also syntactically quite loose, which is an interesting aspect of the language. 
+
+Aside: We are on what we hope is a hiatus while we recover from Covid and other family matters. We plan to resume progress on this before the end of 2022.
+
+## Snapshot of the Pop-11 Grammar, 16th Oct 2022
 ![000](https://user-images.githubusercontent.com/1164439/196039699-5da82439-5b85-4c59-8482-467ada0b5415.svg)
 
 ![001](https://user-images.githubusercontent.com/1164439/196039700-deb52411-4c32-49e5-8a8d-4060c6f35f8f.svg)
